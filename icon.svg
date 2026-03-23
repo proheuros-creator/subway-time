@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="40" fill="#1a1a2e"/>
+  <!-- 8호선 원 -->
+  <circle cx="68" cy="96" r="42" fill="#E6186C"/>
+  <text x="68" y="105" font-family="Arial Black, sans-serif" font-size="40" font-weight="900" fill="white" text-anchor="middle">8</text>
+  <!-- 5호선 원 -->
+  <circle cx="136" cy="96" r="42" fill="#996CAC"/>
+  <text x="136" y="105" font-family="Arial Black, sans-serif" font-size="40" font-weight="900" fill="white" text-anchor="middle">5</text>
+</svg>
