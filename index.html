@@ -264,8 +264,9 @@
     }
 
     async function fetchArrivals(station) {
-      const url = `https://swopenAPI.seoul.go.kr/api/subway/${API_KEY}/json/realtimeStationArrival/0/20/${encodeURIComponent(station)}`;
-      const res = await fetch(url);
+      const apiUrl = `https://swopenAPI.seoul.go.kr/api/subway/${API_KEY}/json/realtimeStationArrival/0/20/${encodeURIComponent(station)}`;
+      const proxyUrl = `https://corsproxy.io/?url=${encodeURIComponent(apiUrl)}`;
+      const res = await fetch(proxyUrl);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
       if (data.errorMessage) throw new Error(data.errorMessage.message || '알 수 없는 오류');
